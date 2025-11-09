@@ -1,0 +1,9 @@
+2025-11-09 17:25:02.878594+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DROP TABLE IF EXISTS [*]USER"; expected "identifier"; SQL statement:
+DROP TABLE IF EXISTS USER [42001-232]
+2025-11-09 17:28:48.619804+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "INSERT INTO [*]USER (name, email, city, street) VALUES ('John Doe', 'john@example.com', 'Kyiv', 'Shevchenka 10'), ('Anna Smith', 'anna@example.com', 'Lviv', 'Franko 5'), ('Max Ivanov', 'max.ivanov@mail.com', 'Odesa', 'Deribasivska 12')"; expected "identifier"; SQL statement:
+INSERT INTO USER (name, email, city, street) VALUES ('John Doe', 'john@example.com', 'Kyiv', 'Shevchenka 10'), ('Anna Smith', 'anna@example.com', 'Lviv', 'Franko 5'), ('Max Ivanov', 'max.ivanov@mail.com', 'Odesa', 'Deribasivska 12') [42001-232]
+2025-11-09 17:29:01.223742+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "INSERT INTO [*]USER (name, email, city, street) VALUES ('John Doe', 'john@example.com', 'Kyiv', 'Shevchenka 10'), ('Anna Smith', 'anna@example.com', 'Lviv', 'Franko 5'), ('Max Ivanov', 'max.ivanov@mail.com', 'Odesa', 'Deribasivska 12')"; expected "identifier"; SQL statement:
+INSERT INTO USER (name, email, city, street) VALUES ('John Doe', 'john@example.com', 'Kyiv', 'Shevchenka 10'), ('Anna Smith', 'anna@example.com', 'Lviv', 'Franko 5'), ('Max Ivanov', 'max.ivanov@mail.com', 'Odesa', 'Deribasivska 12') [42001-232]
